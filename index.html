@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <title>Ahmed Abdelbasir — Backend Engineer · Node.js · NestJS · TypeScript</title>
+  <meta name="description" content="Portfolio of Ahmed Abdelbasir, a backend engineer building secure REST APIs and real-time WebSocket systems for HR/payroll, logistics, and marketplace platforms.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ahmed Abdelbasir — Backend Engineer">
+  <meta property="og:description" content="Secure REST APIs and real-time WebSocket systems for HR/payroll, logistics, and marketplace platforms running in production.">
+  <meta property="og:image" content="assets/images/speedfleet-1.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='41' font-family='Arial,sans-serif' font-size='26' font-weight='700' text-anchor='middle' fill='white'%3EAA%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Ahmed Abdelbasir, home">AA</a>
+      <nav id="menu" class="nav__menu" aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav__tools">
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container">
+        <p class="eyebrow">Cairo, Egypt</p>
+        <h1>Ahmed Abdelbasir</h1>
+        <p class="hero__role">Backend Engineer · Node.js · NestJS · TypeScript</p>
+        <p class="hero__tagline">I build secure REST APIs and real-time WebSocket systems for HR/payroll, logistics, and marketplace platforms running in production.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="assets/Ahmed_Abdelbasir_CV.pdf" download>Download CV</a>
+          <a class="btn btn--ghost" href="mailto:ahmed.abdelbasir140@gmail.com">Contact me</a>
+        </div>
+        <ul class="hero__links" aria-label="Links">
+          <li><a href="mailto:ahmed.abdelbasir140@gmail.com">ahmed.abdelbasir140@gmail.com</a></li>
+          <li><a href="https://linkedin.com/in/ahmed-abdelbasir-726ab4209" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/AMAbdelbasir1" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="section__lead">Production systems I built the backend for. Source code is private; screenshots are shown below.</p>
+
+        <!-- Speedfleet -->
+        <article class="project" id="speedfleet">
+          <header class="project__head">
+            <div>
+              <h3>Speedfleet — Delivery &amp; Logistics Platform <span class="tag">Express</span></h3>
+              <p class="project__links"><a href="https://www.speedfleet.site/" target="_blank" rel="noopener">Live: speedfleet.site ↗</a></p>
+            </div>
+            <span class="badge">Private repository — client work</span>
+          </header>
+          <div class="project__body">
+            <div class="gallery" data-gallery>
+              <button class="gallery__main" type="button" aria-label="Open image in full view">
+                <img src="assets/images/speedfleet-1.webp" alt="Speedfleet admin dashboard with KPIs for orders, riders, and trips" width="1900" height="900" loading="lazy">
+              </button>
+              <div class="gallery__thumbs">
+                <button type="button" class="is-active" aria-label="Show admin dashboard"><img src="assets/images/speedfleet-1.webp" alt="Speedfleet admin dashboard with KPIs for orders, riders, and trips" loading="lazy"></button>
+                <button type="button" aria-label="Show live tracking map"><img src="assets/images/speedfleet-2.webp" alt="Speedfleet live tracking map of riders" loading="lazy"></button>
+              </div>
+              <p class="note">Screenshots use dummy data.</p>
+            </div>
+            <div class="project__info">
+              <ul>
+                <li>Built the backend of a delivery and logistics platform with 50+ modules serving admins, stores, brands, riders, and customers.</li>
+                <li>Developed REST APIs for orders, dispatch, trips, rider shifts, payments, wallets, and accounting; automated order dispatch with Bull queues on Redis.</li>
+                <li>Delivered real-time live tracking and chat over Socket.IO, and scheduled jobs that auto-close rider shifts and breaks.</li>
+                <li>Exposed partner integration APIs with API-key authentication, rate limiting, and HMAC-signed webhooks for order-status updates.</li>
+              </ul>
+              <ul class="chips">
+                <li>Node.js</li><li>Express.js</li><li>PostgreSQL</li><li>Sequelize</li><li>Redis</li><li>Bull</li><li>Socket.IO</li><li>JWT</li><li>Firebase</li><li>Swagger</li><li>Docker</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- HR -->
+        <article class="project" id="hr">
+          <header class="project__head">
+            <div>
+              <h3>HR Portal &amp; Payroll SaaS <span class="tag">NestJS</span></h3>
+            </div>
+            <span class="badge">Private repository — client work</span>
+          </header>
+          <div class="project__body">
+            <div class="gallery" data-gallery>
+              <button class="gallery__main" type="button" aria-label="Open image in full view">
+                <img src="assets/images/hr-1.webp" alt="HR portal dashboard" width="1900" height="900" loading="lazy">
+              </button>
+              <div class="gallery__thumbs">
+                <button type="button" class="is-active" aria-label="Show HR dashboard"><img src="assets/images/hr-1.webp" alt="HR portal dashboard" loading="lazy"></button>
+                <button type="button" aria-label="Show attendance"><img src="assets/images/hr-2.webp" alt="Attendance page with clock-in and clock-out branches" loading="lazy"></button>
+                <button type="button" aria-label="Show employees list"><img src="assets/images/hr-3.webp" alt="Employees list with salaries, vacations, and deductions tabs" loading="lazy"></button>
+              </div>
+              <p class="note">Screenshots use dummy data.</p>
+            </div>
+            <div class="project__info">
+              <ul>
+                <li>Built a multi-company HR and payroll backend in NestJS and TypeScript with 35+ modules: employees, branches, departments, work shifts, attendance, vacations, sick leave, loans, salaries, allowances, deductions, assets, and support tickets.</li>
+                <li>Implemented location-based clock-in/out against branch coordinates, cron jobs that auto-close open attendance, and admin attendance reports grouped by employee.</li>
+                <li>Secured the API with RS256 JWT, role-based guards, request throttling, Helmet, and class-validator DTOs; added Arabic/English responses with i18n.</li>
+                <li>Integrated Sadad payment webhooks, Shopify, AWS S3 presigned uploads, Firebase push notifications, and SendGrid email.</li>
+              </ul>
+              <ul class="chips">
+                <li>NestJS</li><li>TypeScript</li><li>Prisma</li><li>MySQL</li><li>AWS S3</li><li>Firebase</li><li>SendGrid</li><li>Swagger</li><li>Jest</li><li>Docker</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- Thiqah -->
+        <article class="project" id="thiqah">
+          <header class="project__head">
+            <div>
+              <h3>Thiqah — B2B Construction Marketplace <span class="tag">Express + TypeScript</span></h3>
+              <p class="project__links"><a href="https://thiqahkw.com/" target="_blank" rel="noopener">Live: thiqahkw.com ↗</a></p>
+            </div>
+            <span class="badge">Private repository — client work</span>
+          </header>
+          <div class="project__body">
+            <div class="gallery" data-gallery>
+              <button class="gallery__main" type="button" aria-label="Open image in full view">
+                <img src="assets/images/thiqah-1.webp" alt="Thiqah homepage hero" width="1900" height="900" loading="lazy">
+              </button>
+              <div class="gallery__thumbs">
+                <button type="button" class="is-active" aria-label="Show homepage"><img src="assets/images/thiqah-1.webp" alt="Thiqah homepage hero" loading="lazy"></button>
+                <button type="button" aria-label="Show services"><img src="assets/images/thiqah-2.webp" alt="Thiqah services: water tanker, soil, bricks, contracts, insurance" loading="lazy"></button>
+                <button type="button" aria-label="Show service providers"><img src="assets/images/thiqah-3.webp" alt="Thiqah service providers directory" loading="lazy"></button>
+              </div>
+            </div>
+            <div class="project__info">
+              <ul>
+                <li>Built a TypeScript backend for a multi-role B2B marketplace (clients, vendors, admins, arbitrators) with 35+ modules and 70+ Prisma models.</li>
+                <li>Developed APIs for RFQs, quotations, orders, subscriptions, vendor finance, and dispute arbitration, with UPayments (KNET) checkout and payment webhooks.</li>
+                <li>Added real-time chat over Socket.IO, FCM push notifications, Redis, and cron jobs for subscription expiry and data cleanup.</li>
+                <li>Used a layered architecture with Inversify dependency injection, Zod validation, TSOA-generated OpenAPI docs, and Jest/Supertest tests.</li>
+              </ul>
+              <ul class="chips">
+                <li>Node.js</li><li>TypeScript</li><li>Express</li><li>Prisma</li><li>PostgreSQL</li><li>Redis</li><li>Socket.IO</li><li>JWT</li><li>Zod</li><li>Swagger</li><li>Jest</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section section--alt">
+      <div class="container">
+        <h2>Experience</h2>
+        <div class="job">
+          <div class="job__head">
+            <h3>Backend Developer · <a href="https://teknulugy.com/" target="_blank" rel="noopener">Teknulugy - Software Solutions</a></h3>
+            <p class="job__meta">03/2026 – Present · Kuwait (Remote)</p>
+          </div>
+          <ul>
+            <li>Design and build backend systems for HR/payroll SaaS, delivery &amp; logistics, and B2B marketplace products using Node.js, NestJS, Express, and TypeScript.</li>
+            <li>Built real-time features with Socket.IO (live tracking, chat, notifications) supporting 1000+ concurrent users.</li>
+            <li>Implemented secure authentication and authorization with JWT and multi-tier RBAC, plus rate limiting, Helmet, and strict request validation.</li>
+            <li>Optimized PostgreSQL/MySQL performance through query tuning and indexing strategies, improving response efficiency by 40%.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job__head">
+            <h3>Backend Developer Intern · Make Your Miracle</h3>
+            <p class="job__meta">04/2024 – 07/2024 · Giza, Egypt</p>
+          </div>
+          <ul>
+            <li>Built RESTful APIs with Node.js, Express, and MySQL for browsing, cart, orders, and payments.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skills">
+          <div><h3>Backend</h3><ul class="chips"><li>Node.js</li><li>NestJS</li><li>Express.js</li><li>REST APIs</li><li>WebSocket (Socket.IO)</li><li>GraphQL</li><li>Swagger/OpenAPI</li></ul></div>
+          <div><h3>Languages</h3><ul class="chips"><li>TypeScript</li><li>JavaScript</li><li>Python</li><li>C++</li></ul></div>
+          <div><h3>Databases &amp; Caching</h3><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>MSSQL</li><li>Redis</li><li>Prisma</li><li>Sequelize</li></ul></div>
+          <div><h3>DevOps &amp; Tools</h3><ul class="chips"><li>Docker</li><li>Docker Compose</li><li>Kubernetes</li><li>CI/CD</li><li>Git</li><li>GitHub</li><li>Postman</li></ul></div>
+          <div><h3>API Security</h3><ul class="chips"><li>JWT (RS256)</li><li>RBAC</li><li>OWASP</li><li>Rate Limiting</li><li>Helmet</li><li>Input Validation</li><li>HMAC Webhooks</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section section--alt">
+      <div class="container">
+        <h2>Education</h2>
+        <div class="job">
+          <div class="job__head">
+            <h3>B.Sc. Computer Science</h3>
+            <p class="job__meta">2020–2024</p>
+          </div>
+          <p>University of Computer Science and Artificial Intelligence, Sadat, Egypt</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact">
+        <h2>Get in touch</h2>
+        <p class="section__lead">Open to backend engineering opportunities. Based in Cairo, Egypt.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="mailto:ahmed.abdelbasir140@gmail.com">Email me</a>
+          <a class="btn btn--ghost" href="https://linkedin.com/in/ahmed-abdelbasir-726ab4209" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--ghost" href="https://github.com/AMAbdelbasir1" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><p>© 2026 Ahmed Abdelbasir.</p></div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <button class="lightbox__nav lightbox__prev" type="button" aria-label="Previous image">‹</button>
+    <figure>
+      <img alt="" src="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__next" type="button" aria-label="Next image">›</button>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
